@@ -1,0 +1,22 @@
+server:
+  port: 8080
+  mode: release
+
+mysql:
+  host: mysql
+  port: 3306
+  db: point_order
+  user: app
+  password: ""          # 通过环境变量 MYSQL_PASSWORD 注入
+  max_open_conns: 100
+  max_idle_conns: 20
+
+redis:
+  addr: redis:6379
+  password: ""          # 通过环境变量 REDIS_PASSWORD 注入
+  db: 0
+  pool_size: 200
+
+jwt:
+  secret: ""            # 通过环境变量 JWT_SECRET 注入
+  expire: 12h

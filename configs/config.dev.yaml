@@ -1,0 +1,22 @@
+server:
+  port: 8080
+  mode: debug
+
+mysql:
+  host: localhost
+  port: 3306
+  db: point_order
+  user: root
+  password: "123456"
+  max_open_conns: 50
+  max_idle_conns: 10
+
+redis:
+  addr: localhost:6379
+  password: ""
+  db: 0
+  pool_size: 100
+
+jwt:
+  secret: "dev-jwt-secret-key-change-in-prod"
+  expire: 24h
